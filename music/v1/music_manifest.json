@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "baseUrl": "https://nagamine-git.github.io/airgap-support/music/v1/",
+ "presets": [
+  {
+   "id": "deep_focus",
+   "group": "focus",
+   "tempo": null,
+   "tracks": [
+    {
+     "id": "deep_focus_1",
+     "bundled": "deep_focus_1.m4a",
+     "remote": "deep_focus_1_hq.m4a",
+     "bytes": 7790331,
+     "sha256": "68c64818a717cc52dfa91415b92acfed8024aa0b497693904a3f23229f3b2917",
+     "seconds": 235.6
+    },
+    {
+     "id": "deep_focus_2",
+     "bundled": null,
+     "remote": "deep_focus_2_hq.m4a",
+     "bytes": 7739308,
+     "sha256": "856fb8a19f6462ce4ffc92d32c5a192d47b59d037c3736aa6119532eeb547a7d",
+     "seconds": 235.1
+    },
+    {
+     "id": "deep_focus_3",
+     "bundled": null,
+     "remote": "deep_focus_3_hq.m4a",
+     "bytes": 7808865,
+     "sha256": "141f4c5c3b9cc5b44ab9154da0da6a4f939e39061a8d9759b2630ae4ebae35d5",
+     "seconds": 235.6
+    }
+   ]
+  },
+  {
+   "id": "flow",
+   "group": "focus",
+   "tempo": 78,
+   "tracks": [
+    {
+     "id": "flow_1",
+     "bundled": "flow_1.m4a",
+     "remote": "flow_1_hq.m4a",
+     "bytes": 7938456,
+     "sha256": "dd9ed850a82ef55ecada442e6e7a810c4a071a949622fab89fa78dea39a0fd82",
+     "seconds": 235.5
+    },
+    {
+     "id": "flow_2",
+     "bundled": null,
+     "remote": "flow_2_hq.m4a",
+     "bytes": 7822186,
+     "sha256": "ef33c45f891a2652cc6f5766d55edc0c6c3d42b112e70393c9cae2dc70225873",
+     "seconds": 235.5
+    },
+    {
+     "id": "flow_3",
+     "bundled": null,
+     "remote": "flow_3_hq.m4a",
+     "bytes": 7741933,
+     "sha256": "21c7febc84588086ef593e6ae2776ee9d587627d4339133d93b754fa63d05d08",
+     "seconds": 235.6
+    }
+   ]
+  },
+  {
+   "id": "quiet_desk",
+   "group": "focus",
+   "tempo": 66,
+   "tracks": [
+    {
+     "id": "quiet_desk_1",
+     "bundled": "quiet_desk_1.m4a",
+     "remote": "quiet_desk_1_hq.m4a",
+     "bytes": 7856078,
+     "sha256": "4fde8dcaac6b3c857d4e7897055a84b7bba1cfc05fc806ea403799fa8f3cdd03",
+     "seconds": 235.2
+    },
+    {
+     "id": "quiet_desk_2",
+     "bundled": null,
+     "remote": "quiet_desk_2_hq.m4a",
+     "bytes": 8104800,
+     "sha256": "60fb0a6bb0610510747e698e829d461c8024a2a1a4cdb140261dc6af684833ca",
+     "seconds": 235.1
+    },
+    {
+     "id": "quiet_desk_3",
+     "bundled": null,
+     "remote": "quiet_desk_3_hq.m4a",
+     "bytes": 7835344,
+     "sha256": "abae86dc47f7d4e2a9d2304af2dde5a7357862b1303552f0b06c1c73320fb05d",
+     "seconds": 235.6
+    }
+   ]
+  },
+  {
+   "id": "rain",
+   "group": "focus",
+   "tempo": null,
+   "tracks": [
+    {
+     "id": "rain_1",
+     "bundled": "rain_1.m4a",
+     "remote": "rain_1_hq.m4a",
+     "bytes": 7773161,
+     "sha256": "3b22f9d689d0d4ef607dee1ab516f369072b7ab309e457bf86bebf69050accaa",
+     "seconds": 235.2
+    },
+    {
+     "id": "rain_2",
+     "bundled": null,
+     "remote": "rain_2_hq.m4a",
+     "bytes": 7774167,
+     "sha256": "ca9da32a5055d8548329a26ac26b90205eb642e9dcf295dc57763e894779f6ed",
+     "seconds": 235.2
+    },
+    {
+     "id": "rain_3",
+     "bundled": null,
+     "remote": "rain_3_hq.m4a",
+     "bytes": 7800143,
+     "sha256": "7a2298801cbfea5c75a39c16cc3fdf1d1f2d49861c2617f30f4ea7223da110d1",
+     "seconds": 235.2
+    }
+   ]
+  },
+  {
+   "id": "night_piano",
+   "group": "sleep",
+   "tempo": 54,
+   "tracks": [
+    {
+     "id": "night_piano_1",
+     "bundled": "night_piano_1.m4a",
+     "remote": "night_piano_1_hq.m4a",
+     "bytes": 7775420,
+     "sha256": "9b29f639a4e38c06a7a819f9928b9a3e10c21bd89bcf42f0e8990f20c787d28f",
+     "seconds": 235.6
+    },
+    {
+     "id": "night_piano_2",
+     "bundled": null,
+     "remote": "night_piano_2_hq.m4a",
+     "bytes": 7654999,
+     "sha256": "a8974acd6103e2b638b71a5f1cb98b5d47a3653337b47882add06958398e424c",
+     "seconds": 235.6
+    },
+    {
+     "id": "night_piano_3",
+     "bundled": null,
+     "remote": "night_piano_3_hq.m4a",
+     "bytes": 7782813,
+     "sha256": "108a2f8746d0cf90f8a76965da1ea6636bc73e66e0b4163989d183c0f0802423",
+     "seconds": 235.1
+    }
+   ]
+  },
+  {
+   "id": "deep_sleep",
+   "group": "sleep",
+   "tempo": null,
+   "tracks": [
+    {
+     "id": "deep_sleep_1",
+     "bundled": "deep_sleep_1.m4a",
+     "remote": "deep_sleep_1_hq.m4a",
+     "bytes": 7794047,
+     "sha256": "e1195c4c8349486dcb202f69dd4d640ee4b88d33758750b87b791fa9912ca037",
+     "seconds": 235.3
+    },
+    {
+     "id": "deep_sleep_2",
+     "bundled": null,
+     "remote": "deep_sleep_2_hq.m4a",
+     "bytes": 7799589,
+     "sha256": "4d2c9c574713761482c5e35531452bbe35e4eceb9e4140c297a86aface21df5a",
+     "seconds": 235.5
+    },
+    {
+     "id": "deep_sleep_3",
+     "bundled": null,
+     "remote": "deep_sleep_3_hq.m4a",
+     "bytes": 7719175,
+     "sha256": "e172e040c66cc2d40237e55754b241f0d70e4205e98d5c21e24b60a9f7bac098",
+     "seconds": 235.2
+    }
+   ]
+  },
+  {
+   "id": "breath",
+   "group": "sleep",
+   "tempo": null,
+   "tracks": [
+    {
+     "id": "breath_1",
+     "bundled": "breath_1.m4a",
+     "remote": "breath_1_hq.m4a",
+     "bytes": 7765926,
+     "sha256": "befe1f055dbf5fdd927c06611ce72dd0bab0d80b12604af1c47ccb5c0966ff69",
+     "seconds": 235.6
+    },
+    {
+     "id": "breath_2",
+     "bundled": null,
+     "remote": "breath_2_hq.m4a",
+     "bytes": 7730988,
+     "sha256": "a9927cc43202f63db85a5f4ee673fd0e94ff780771ac58df9208e8d94272e019",
+     "seconds": 235.2
+    },
+    {
+     "id": "breath_3",
+     "bundled": null,
+     "remote": "breath_3_hq.m4a",
+     "bytes": 7744147,
+     "sha256": "1a472f807b1444eb40a784f98ebca518fc91854a5a59959a163024fd230a6f10",
+     "seconds": 235.6
+    }
+   ]
+  },
+  {
+   "id": "workout",
+   "group": "move",
+   "tempo": 128,
+   "tracks": [
+    {
+     "id": "workout_1",
+     "bundled": "workout_1.m4a",
+     "remote": "workout_1_hq.m4a",
+     "bytes": 7769767,
+     "sha256": "2d1f2c2ef15280467181249d088dfae77325ade931aa128bbfc2c913890c84bf",
+     "seconds": 234.9
+    },
+    {
+     "id": "workout_2",
+     "bundled": null,
+     "remote": "workout_2_hq.m4a",
+     "bytes": 7746122,
+     "sha256": "38584dbf69c24fbc7d26e02e268b6f7e58909f871ad8e2f9140405e815a16623",
+     "seconds": 234.3
+    },
+    {
+     "id": "workout_3",
+     "bundled": null,
+     "remote": "workout_3_hq.m4a",
+     "bytes": 7788391,
+     "sha256": "471d4847ee90994cfbb9a6d7412181fc9fc53e4941497bf7957b1eaa4f8e9957",
+     "seconds": 235.2
+    }
+   ]
+  },
+  {
+   "id": "running",
+   "group": "move",
+   "tempo": 175,
+   "tracks": [
+    {
+     "id": "running_1",
+     "bundled": "running_1.m4a",
+     "remote": "running_1_hq.m4a",
+     "bytes": 7837932,
+     "sha256": "85d893fb67bd6a4548f36c668ccac53c4af63a0e2f3b624baae3b6fdffb365d3",
+     "seconds": 234.7
+    },
+    {
+     "id": "running_2",
+     "bundled": null,
+     "remote": "running_2_hq.m4a",
+     "bytes": 7796569,
+     "sha256": "4312e815c2d0b606f7dcef8b11c524146de5d857694edba56a936003b5e5550e",
+     "seconds": 234.4
+    },
+    {
+     "id": "running_3",
+     "bundled": null,
+     "remote": "running_3_hq.m4a",
+     "bytes": 7793955,
+     "sha256": "bfbfd735f13f2bb2c78730f3ed0479b7e81732441680a048aa9bcaa6be6fa233",
+     "seconds": 235.1
+    }
+   ]
+  }
+ ]
+}
